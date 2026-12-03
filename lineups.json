@@ -1,7 +1,47 @@
 {
   "schemaVersion": 1,
-  "revision": "2026-12-03 S19首批三套推荐",
+  "revision": "2026-12-04 S19新增三套推荐",
   "rows": [
+    {
+      "n": "古典爵士烬",
+      "season": "s19",
+      "cat": "cur",
+      "mainC": [
+        "烬"
+      ],
+      "ver": "V19.1",
+      "tier": "T0+",
+      "isRec": true,
+      "note": "开服必玩系列！",
+      "publishedAt": "2026-12-03T17:45:09.791Z",
+      "code": "#S19「古典爵士烬」（蚊酱）#MjE5OTkwMzU4Nzg0MzIzNzkxNzk2MzE5MzkwODU1"
+    },
+    {
+      "n": "高能酸辣粉",
+      "season": "s19",
+      "cat": "cur",
+      "mainC": [],
+      "ver": "V19.1",
+      "tier": "T0+",
+      "isRec": true,
+      "note": "低费赌狗，强度一流！",
+      "publishedAt": "2026-12-03T17:45:09.791Z",
+      "code": "#S19「高能酸辣粉」（蚊酱）#MjE5OTkwMzU4Nzg0MzIzNzkxNzk2MzE5NTQ4OTA4"
+    },
+    {
+      "n": "爵士九五·泽丽",
+      "season": "s19",
+      "cat": "cur",
+      "mainC": [
+        "泽丽"
+      ],
+      "ver": "V19.1",
+      "tier": "T0+",
+      "isRec": true,
+      "note": "开服最强九五阵容！",
+      "publishedAt": "2026-12-03T17:45:09.791Z",
+      "code": "#S19「爵士九五」（蚊酱）#MjE5OTkwMzU4Nzg0MzIzNzkxNzk2MzE5ODA2NDc5"
+    },
     {
       "n": "闭环金克丝",
       "season": "s19",
