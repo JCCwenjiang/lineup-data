@@ -1,7 +1,35 @@
 {
   "schemaVersion": 1,
-  "revision": "2026-12-04 S19新增三套推荐",
+  "revision": "2026-12-05 S19新增两套推荐",
   "rows": [
+    {
+      "n": "无限金币德莱文",
+      "season": "s19",
+      "cat": "cur",
+      "mainC": [
+        "德莱文"
+      ],
+      "ver": "V19.1",
+      "tier": "T0+",
+      "isRec": true,
+      "note": "神器有金币类无脑冲！！",
+      "updatedAt": "2026-12-05T00:00:00+08:00",
+      "code": "#S19「无限金币德莱文」（蚊酱）#MjE5OTkwMzU4Nzg0MzIzNzkxNzk2MzkyODMyOTcx"
+    },
+    {
+      "n": "天才大龙",
+      "season": "s19",
+      "cat": "cur",
+      "mainC": [
+        "大龙"
+      ],
+      "ver": "V19.1",
+      "tier": "T0+",
+      "isRec": true,
+      "note": "有天才转可以冲一下这套，伤害爆炸！",
+      "updatedAt": "2026-12-05T00:00:00+08:00",
+      "code": "#S19「天才大龙」（蚊酱）#MjE5OTkwMzU4Nzg0MzIzNzkxNzk2MzkyOTg5OTU1"
+    },
     {
       "n": "古典爵士烬",
       "season": "s19",
