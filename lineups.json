@@ -1,7 +1,21 @@
 {
   "schemaVersion": 1,
-  "revision": "2026-12-06 S19新增国风95霞和真伤95亚索",
+  "revision": "2026-12-06 S19新增4433薇恩",
   "rows": [
+    {
+      "n": "4433薇恩",
+      "season": "s19",
+      "cat": "cur",
+      "mainC": [
+        "薇恩"
+      ],
+      "ver": "V19.1",
+      "tier": "T0+",
+      "note": "适合把把硬玩，冲大师必备！",
+      "isRec": true,
+      "updatedAt": "2026-12-06T00:00:00+08:00",
+      "code": "#S19「4433薇恩」（蚊酱）#MjE5OTkwMzU4Nzg0MzIzNzkxNzk2NDg4NzQxNjE5"
+    },
     {
       "n": "国风95霞",
       "season": "s19",
