@@ -1,7 +1,39 @@
 {
   "schemaVersion": 1,
-  "revision": "2026-12-05 S19新增两套推荐",
+  "revision": "2026-12-06 S19新增国风95霞和真伤95亚索",
   "rows": [
+    {
+      "n": "国风95霞",
+      "season": "s19",
+      "cat": "cur",
+      "ver": "V19.1",
+      "mainC": [
+        "霞"
+      ],
+      "tier": "T0+",
+      "note": "隐藏彩蛋11人口秒杀3星5费！",
+      "tags": [
+        "赌狗"
+      ],
+      "isRec": true,
+      "updatedAt": "2026-12-06T00:00:00+08:00",
+      "code": "#S19「国风95霞」（蚊酱）#MjE5OTkwMzU4Nzg0MzIzNzkxNzk2NDU0OTgzOTU4"
+    },
+    {
+      "n": "真伤95亚索",
+      "season": "s19",
+      "cat": "cur",
+      "ver": "V19.1",
+      "mainC": [
+        "亚索"
+      ],
+      "tier": "T1+",
+      "note": "开局真伤多可以考虑冲一下！",
+      "tags": [],
+      "isRec": true,
+      "updatedAt": "2026-12-06T00:00:00+08:00",
+      "code": "#S19「真伤95亚索」（蚊酱）#MjE5OTkwMzU4Nzg0MzIzNzkxNzk2NDUyMzcxOTky"
+    },
     {
       "n": "无限金币德莱文",
       "season": "s19",
