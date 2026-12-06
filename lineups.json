@@ -1,7 +1,23 @@
 {
   "schemaVersion": 1,
-  "revision": "2026-12-06 S19新增4433薇恩",
+  "revision": "2026-12-07 S19更新真伤亚索",
   "rows": [
+    {
+      "n": "真伤亚索",
+      "season": "s19",
+      "cat": "cur",
+      "ver": "V19.1",
+      "mainC": [
+        "亚索"
+      ],
+      "tier": "T0+",
+      "note": "A面连胜运营，7级解锁亚索，8级锁血速9，五真伤强势成型。",
+      "tags": [],
+      "isRec": true,
+      "updatedAt": "2026-12-07T00:00:00+08:00",
+      "code": "#S19「真伤亚索」（蚊酱）#MjE5OTkwMzU4Nzg0MzIzNzkxNzk2NTcxNTA5MDMw",
+      "id": "s19|真伤95亚索"
+    },
     {
       "n": "4433薇恩",
       "season": "s19",
@@ -32,21 +48,6 @@
       "isRec": true,
       "updatedAt": "2026-12-06T00:00:00+08:00",
       "code": "#S19「国风95霞」（蚊酱）#MjE5OTkwMzU4Nzg0MzIzNzkxNzk2NDU0OTgzOTU4"
-    },
-    {
-      "n": "真伤95亚索",
-      "season": "s19",
-      "cat": "cur",
-      "ver": "V19.1",
-      "mainC": [
-        "亚索"
-      ],
-      "tier": "T1+",
-      "note": "开局真伤多可以考虑冲一下！",
-      "tags": [],
-      "isRec": true,
-      "updatedAt": "2026-12-06T00:00:00+08:00",
-      "code": "#S19「真伤95亚索」（蚊酱）#MjE5OTkwMzU4Nzg0MzIzNzkxNzk2NDUyMzcxOTky"
     },
     {
       "n": "无限金币德莱文",
