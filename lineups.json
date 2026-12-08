@@ -1,22 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": "2026-12-08 S19新增狗头烈娜塔",
+  "revision": "2026-12-08 阵容下架更新",
   "rows": [
-    {
-      "n": "狗头烈娜塔",
-      "season": "s19",
-      "cat": "cur",
-      "mainC": [
-        "狗头",
-        "烈娜塔"
-      ],
-      "ver": "V19.1",
-      "tier": "T0",
-      "note": "热补后最新强势上分阵容！",
-      "isRec": false,
-      "updatedAt": "2026-12-08T00:00:00+08:00",
-      "code": "#S19「狗头烈娜塔」（蚊酱）#MjE5OTkwMzU4Nzg0MzIzNzkxNzk2NzIzODUyNzk1"
-    },
     {
       "n": "五杀铁男95",
       "season": "s19",
