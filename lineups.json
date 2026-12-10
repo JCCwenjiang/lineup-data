@@ -1,7 +1,37 @@
 {
   "schemaVersion": 1,
-  "revision": "2026-12-10 S19新增五杀永恩",
+  "revision": "2026-12-10 S19新增编舞永恩、7离子金丝格",
   "rows": [
+    {
+      "n": "编舞永恩",
+      "season": "s19",
+      "cat": "cur",
+      "mainC": [
+        "永恩",
+        "盖伦"
+      ],
+      "ver": "V19.1a",
+      "tier": "T0+",
+      "isRec": true,
+      "note": "连胜运营速8，永恩盖伦双核锁血，9级补月男与卡牌提升上限。",
+      "updatedAt": "2026-12-10T00:00:00+08:00",
+      "code": "#S19「编舞永恩」（蚊酱）#MjE5OTkwMzU4Nzg0MzIzNzkxNzk2ODk2NDkyMDI2"
+    },
+    {
+      "n": "7离子金丝格",
+      "season": "s19",
+      "cat": "cur",
+      "mainC": [
+        "金克丝",
+        "格温"
+      ],
+      "ver": "V19.1a",
+      "tier": "T0+",
+      "isRec": true,
+      "note": "离子连胜过渡，8级七离子锁血，9级补两星格温，双C输出大成。",
+      "updatedAt": "2026-12-10T00:00:00+08:00",
+      "code": "#S19「7离子金丝格」（蚊酱）#MjE5OTkwMzU4Nzg0MzIzNzkxNzk2ODk2NjA4NTk3"
+    },
     {
       "n": "五杀永恩",
       "season": "s19",
