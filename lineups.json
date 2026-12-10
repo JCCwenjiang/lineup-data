@@ -1,7 +1,21 @@
 {
   "schemaVersion": 1,
-  "revision": "2026-12-10 四套推荐",
+  "revision": "2026-12-10 S19新增五杀永恩",
   "rows": [
+    {
+      "n": "五杀永恩",
+      "season": "s19",
+      "cat": "cur",
+      "mainC": [
+        "永恩"
+      ],
+      "ver": "V19.1a",
+      "tier": "T0+",
+      "isRec": true,
+      "note": "五杀转永恩，8级七五杀锁血，9级补齐四编舞，三核输出大成。",
+      "updatedAt": "2026-12-10T00:00:00+08:00",
+      "code": "#S19「五杀永恩」（蚊酱）#MjE5OTkwMzU4Nzg0MzIzNzkxNzk2ODkwNjQ2OTY4"
+    },
     {
       "n": "闭环天使",
       "season": "s19",
