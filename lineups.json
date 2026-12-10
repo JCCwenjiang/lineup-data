@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": "2026-12-10 新增闭环天使，清除V19.1标签",
+  "revision": "2026-12-10 调整三套T0+阵容排序",
   "rows": [
     {
       "n": "闭环天使",
@@ -15,6 +15,51 @@
       "note": "五杀连胜过渡，7级解锁天使，8级锁血速9，爵士闭环大成。",
       "updatedAt": "2026-12-10T00:00:00+08:00",
       "code": "#S19「闭环天使」（蚊酱）#MjE5OTkwMzU4Nzg0MzIzNzkxNzk2ODE0ODU4ODQ2"
+    },
+    {
+      "n": "五杀铁男95",
+      "season": "s19",
+      "cat": "cur",
+      "mainC": [
+        "铁男"
+      ],
+      "ver": "V19.1",
+      "tier": "T0+",
+      "note": "五杀连胜运营，8级解锁铁男，赢4输3解锁洛，速9高费大成。",
+      "isRec": false,
+      "updatedAt": "2026-12-10T00:00:00+08:00",
+      "code": "#S19「五杀铁男95」（蚊酱）#MjE5OTkwMzU4Nzg0MzIzNzkxNzk2NjUxNTUxODUz"
+    },
+    {
+      "n": "真伤亚索",
+      "season": "s19",
+      "cat": "cur",
+      "ver": "V19.1",
+      "mainC": [
+        "亚索"
+      ],
+      "tier": "T0+",
+      "note": "A面连胜运营，7级解锁亚索，8级锁血速9，五真伤强势成型。",
+      "tags": [],
+      "isRec": false,
+      "updatedAt": "2026-12-10T00:00:00+08:00",
+      "code": "#S19「真伤亚索」（蚊酱）#MjE5OTkwMzU4Nzg0MzIzNzkxNzk2NTcxNTA5MDMw",
+      "id": "s19|真伤95亚索"
+    },
+    {
+      "n": "国风95霞",
+      "season": "s19",
+      "cat": "cur",
+      "ver": "V19.1",
+      "mainC": [
+        "霞"
+      ],
+      "tier": "T0+",
+      "note": "隐藏彩蛋11人口秒杀3星5费！",
+      "tags": [],
+      "isRec": false,
+      "updatedAt": "2026-12-10T00:00:00+08:00",
+      "code": "#S19「国风95霞」（蚊酱）#MjE5OTkwMzU4Nzg0MzIzNzkxNzk2NDU0OTgzOTU4"
     },
     {
       "n": "狗头烈娜塔",
@@ -32,36 +77,6 @@
       "code": "#S19「狗头烈娜塔」（蚊酱）#MjE5OTkwMzU4Nzg0MzIzNzkxNzk2NzM3MDE1Nzkz"
     },
     {
-      "n": "五杀铁男95",
-      "season": "s19",
-      "cat": "cur",
-      "mainC": [
-        "铁男"
-      ],
-      "ver": "V19.1",
-      "tier": "T0+",
-      "note": "五杀连胜运营，8级解锁铁男，赢4输3解锁洛，速9高费大成。",
-      "isRec": false,
-      "updatedAt": "2026-12-08T00:00:00+08:00",
-      "code": "#S19「五杀铁男95」（蚊酱）#MjE5OTkwMzU4Nzg0MzIzNzkxNzk2NjUxNTUxODUz"
-    },
-    {
-      "n": "真伤亚索",
-      "season": "s19",
-      "cat": "cur",
-      "ver": "V19.1",
-      "mainC": [
-        "亚索"
-      ],
-      "tier": "T0+",
-      "note": "A面连胜运营，7级解锁亚索，8级锁血速9，五真伤强势成型。",
-      "tags": [],
-      "isRec": false,
-      "updatedAt": "2026-12-07T00:00:00+08:00",
-      "code": "#S19「真伤亚索」（蚊酱）#MjE5OTkwMzU4Nzg0MzIzNzkxNzk2NTcxNTA5MDMw",
-      "id": "s19|真伤95亚索"
-    },
-    {
       "n": "4433薇恩",
       "season": "s19",
       "cat": "cur",
@@ -74,21 +89,6 @@
       "isRec": false,
       "updatedAt": "2026-12-06T00:00:00+08:00",
       "code": "#S19「4433薇恩」（蚊酱）#MjE5OTkwMzU4Nzg0MzIzNzkxNzk2NDg4NzQxNjE5"
-    },
-    {
-      "n": "国风95霞",
-      "season": "s19",
-      "cat": "cur",
-      "ver": "V19.1",
-      "mainC": [
-        "霞"
-      ],
-      "tier": "T0+",
-      "note": "隐藏彩蛋11人口秒杀3星5费！",
-      "tags": [],
-      "isRec": false,
-      "updatedAt": "2026-12-06T00:00:00+08:00",
-      "code": "#S19「国风95霞」（蚊酱）#MjE5OTkwMzU4Nzg0MzIzNzkxNzk2NDU0OTgzOTU4"
     },
     {
       "n": "无限金币德莱文",
