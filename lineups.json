@@ -1,7 +1,21 @@
 {
   "schemaVersion": 1,
-  "revision": "2026-12-08 更新狗头烈娜塔阵容码",
+  "revision": "2026-12-10 新增闭环天使，清除V19.1标签",
   "rows": [
+    {
+      "n": "闭环天使",
+      "season": "s19",
+      "cat": "cur",
+      "mainC": [
+        "天使"
+      ],
+      "ver": "V19.1a",
+      "tier": "T0+",
+      "isRec": true,
+      "note": "五杀连胜过渡，7级解锁天使，8级锁血速9，爵士闭环大成。",
+      "updatedAt": "2026-12-10T00:00:00+08:00",
+      "code": "#S19「闭环天使」（蚊酱）#MjE5OTkwMzU4Nzg0MzIzNzkxNzk2ODE0ODU4ODQ2"
+    },
     {
       "n": "狗头烈娜塔",
       "season": "s19",
@@ -27,7 +41,7 @@
       "ver": "V19.1",
       "tier": "T0+",
       "note": "五杀连胜运营，8级解锁铁男，赢4输3解锁洛，速9高费大成。",
-      "isRec": true,
+      "isRec": false,
       "updatedAt": "2026-12-08T00:00:00+08:00",
       "code": "#S19「五杀铁男95」（蚊酱）#MjE5OTkwMzU4Nzg0MzIzNzkxNzk2NjUxNTUxODUz"
     },
@@ -42,7 +56,7 @@
       "tier": "T0+",
       "note": "A面连胜运营，7级解锁亚索，8级锁血速9，五真伤强势成型。",
       "tags": [],
-      "isRec": true,
+      "isRec": false,
       "updatedAt": "2026-12-07T00:00:00+08:00",
       "code": "#S19「真伤亚索」（蚊酱）#MjE5OTkwMzU4Nzg0MzIzNzkxNzk2NTcxNTA5MDMw",
       "id": "s19|真伤95亚索"
@@ -57,7 +71,7 @@
       "ver": "V19.1",
       "tier": "T0+",
       "note": "适合把把硬玩，冲大师必备！",
-      "isRec": true,
+      "isRec": false,
       "updatedAt": "2026-12-06T00:00:00+08:00",
       "code": "#S19「4433薇恩」（蚊酱）#MjE5OTkwMzU4Nzg0MzIzNzkxNzk2NDg4NzQxNjE5"
     },
@@ -71,10 +85,8 @@
       ],
       "tier": "T0+",
       "note": "隐藏彩蛋11人口秒杀3星5费！",
-      "tags": [
-        "赌狗"
-      ],
-      "isRec": true,
+      "tags": [],
+      "isRec": false,
       "updatedAt": "2026-12-06T00:00:00+08:00",
       "code": "#S19「国风95霞」（蚊酱）#MjE5OTkwMzU4Nzg0MzIzNzkxNzk2NDU0OTgzOTU4"
     },
@@ -87,7 +99,7 @@
       ],
       "ver": "V19.1",
       "tier": "T0+",
-      "isRec": true,
+      "isRec": false,
       "note": "神器有金币类无脑冲！！",
       "updatedAt": "2026-12-05T00:00:00+08:00",
       "code": "#S19「无限金币德莱文」（蚊酱）#MjE5OTkwMzU4Nzg0MzIzNzkxNzk2MzkyODMyOTcx"
@@ -101,7 +113,7 @@
       ],
       "ver": "V19.1",
       "tier": "T0+",
-      "isRec": true,
+      "isRec": false,
       "note": "有天才转可以冲一下这套，伤害爆炸！",
       "updatedAt": "2026-12-05T00:00:00+08:00",
       "code": "#S19「天才大龙」（蚊酱）#MjE5OTkwMzU4Nzg0MzIzNzkxNzk2MzkyOTg5OTU1"
@@ -115,7 +127,7 @@
       ],
       "ver": "V19.1",
       "tier": "T0+",
-      "isRec": true,
+      "isRec": false,
       "note": "开服必玩系列！",
       "publishedAt": "2026-12-03T17:45:09.791Z",
       "code": "#S19「古典爵士烬」（蚊酱）#MjE5OTkwMzU4Nzg0MzIzNzkxNzk2MzE5MzkwODU1"
@@ -127,7 +139,7 @@
       "mainC": [],
       "ver": "V19.1",
       "tier": "T0+",
-      "isRec": true,
+      "isRec": false,
       "note": "低费赌狗，强度一流！",
       "publishedAt": "2026-12-03T17:45:09.791Z",
       "code": "#S19「高能酸辣粉」（蚊酱）#MjE5OTkwMzU4Nzg0MzIzNzkxNzk2MzE5NTQ4OTA4"
@@ -141,7 +153,7 @@
       ],
       "ver": "V19.1",
       "tier": "T0+",
-      "isRec": true,
+      "isRec": false,
       "note": "开服最强九五阵容！",
       "publishedAt": "2026-12-03T17:45:09.791Z",
       "code": "#S19「爵士九五」（蚊酱）#MjE5OTkwMzU4Nzg0MzIzNzkxNzk2MzE5ODA2NDc5"
@@ -155,7 +167,7 @@
       ],
       "ver": "V19.1",
       "tier": "T0+",
-      "isRec": true,
+      "isRec": false,
       "note": "开服必玩系列！",
       "publishedAt": "2026-12-03T07:07:30.177Z",
       "code": "#蚊酱S19「闭环金克丝」#MjE5OTkwMzU4Nzg0MzIzNzkxNzk2Mjg4OTM2MzI3"
@@ -169,7 +181,7 @@
       ],
       "ver": "V19.1",
       "tier": "T0+",
-      "isRec": true,
+      "isRec": false,
       "note": "开服必玩系列！",
       "publishedAt": "2026-12-03T07:07:30.177Z",
       "code": "#蚊酱S19「合奏琴女」#MjE5OTkwMzU4Nzg0MzIzNzkxNzk2MjgxMDU5NjYx"
@@ -183,7 +195,7 @@
       ],
       "ver": "V19.1",
       "tier": "T0+",
-      "isRec": true,
+      "isRec": false,
       "note": "开服必玩系列！",
       "publishedAt": "2026-12-03T07:07:30.177Z",
       "code": "#蚊酱S19「天才蚂蚱」#MjE5OTkwMzU4Nzg0MzIzNzkxNzk2MjgxMzE5Nzgw"
