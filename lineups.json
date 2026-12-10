@@ -1,7 +1,22 @@
 {
   "schemaVersion": 1,
-  "revision": "2026-12-10 S19新增编舞永恩、7离子金丝格",
+  "revision": "2026-12-11 S19新增无限金币寒冰俄洛伊",
   "rows": [
+    {
+      "n": "无限金币寒冰俄洛伊",
+      "season": "s19",
+      "cat": "cur",
+      "mainC": [
+        "寒冰",
+        "俄洛伊"
+      ],
+      "ver": "V19.1a",
+      "tier": "T0+",
+      "isRec": true,
+      "note": "6级慢D双三星，俄洛依无限打钱，四个三星质变，后期拉9提升上限。",
+      "updatedAt": "2026-12-11T00:00:00+08:00",
+      "code": "#S19「无限金币寒冰俄洛伊」（蚊酱）#MjE5OTkwMzU4Nzg0MzIzNzkxNzk2OTE0NjY4NTAw"
+    },
     {
       "n": "编舞永恩",
       "season": "s19",
