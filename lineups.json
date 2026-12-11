@@ -18,6 +18,10 @@
       "code": "#S19「无限金币俄洛伊」（蚊酱）#MjE5OTkwMzU4Nzg0MzIzNzkxNzk2OTg5NzY1OTM3",
       "tags": [
         "2费赌狗"
+      ],
+      "rankKey": "无限金币俄洛伊",
+      "previousNames": [
+        "无限金币寒冰俄洛伊"
       ]
     },
     {
@@ -33,7 +37,8 @@
       "isRec": true,
       "note": "连胜运营速8，永恩盖伦双核锁血，9级补月男与卡牌提升上限。",
       "updatedAt": "2026-12-10T00:00:00+08:00",
-      "code": "#S19「编舞永恩」（蚊酱）#MjE5OTkwMzU4Nzg0MzIzNzkxNzk2ODk2NDkyMDI2"
+      "code": "#S19「编舞永恩」（蚊酱）#MjE5OTkwMzU4Nzg0MzIzNzkxNzk2ODk2NDkyMDI2",
+      "rankKey": "编舞永恩"
     },
     {
       "n": "7离子金丝格",
@@ -48,7 +53,8 @@
       "isRec": true,
       "note": "离子连胜过渡，8级七离子锁血，9级补两星格温，双C输出大成。",
       "updatedAt": "2026-12-10T00:00:00+08:00",
-      "code": "#S19「7离子金丝格」（蚊酱）#MjE5OTkwMzU4Nzg0MzIzNzkxNzk2ODk2OTk4MTcz"
+      "code": "#S19「7离子金丝格」（蚊酱）#MjE5OTkwMzU4Nzg0MzIzNzkxNzk2ODk2OTk4MTcz",
+      "rankKey": "7离子金丝格"
     },
     {
       "n": "五杀永恩",
@@ -62,7 +68,8 @@
       "isRec": true,
       "note": "五杀转永恩，8级七五杀锁血，9级补齐四编舞，三核输出大成。",
       "updatedAt": "2026-12-10T00:00:00+08:00",
-      "code": "#S19「五杀永恩」（蚊酱）#MjE5OTkwMzU4Nzg0MzIzNzkxNzk2ODkwNjQ2OTY4"
+      "code": "#S19「五杀永恩」（蚊酱）#MjE5OTkwMzU4Nzg0MzIzNzkxNzk2ODkwNjQ2OTY4",
+      "rankKey": "五杀永恩"
     },
     {
       "n": "闭环天使",
@@ -76,7 +83,8 @@
       "isRec": true,
       "note": "五杀连胜过渡，7级解锁天使，8级锁血速9，爵士闭环大成。",
       "updatedAt": "2026-12-10T00:00:00+08:00",
-      "code": "#S19「闭环天使」（蚊酱）#MjE5OTkwMzU4Nzg0MzIzNzkxNzk2ODE0ODU4ODQ2"
+      "code": "#S19「闭环天使」（蚊酱）#MjE5OTkwMzU4Nzg0MzIzNzkxNzk2ODE0ODU4ODQ2",
+      "rankKey": "闭环天使"
     },
     {
       "n": "五杀铁男95",
@@ -90,7 +98,8 @@
       "note": "五杀连胜运营，8级解锁铁男，赢4输3解锁洛，速9高费大成。",
       "isRec": true,
       "updatedAt": "2026-12-10T00:00:00+08:00",
-      "code": "#S19「五杀铁男95」（蚊酱）#MjE5OTkwMzU4Nzg0MzIzNzkxNzk2NjUxNTUxODUz"
+      "code": "#S19「五杀铁男95」（蚊酱）#MjE5OTkwMzU4Nzg0MzIzNzkxNzk2NjUxNTUxODUz",
+      "rankKey": "五杀铁男95"
     },
     {
       "n": "真伤亚索",
@@ -106,7 +115,8 @@
       "isRec": true,
       "updatedAt": "2026-12-10T00:00:00+08:00",
       "code": "#S19「真伤亚索」（蚊酱）#MjE5OTkwMzU4Nzg0MzIzNzkxNzk2NTcxNTA5MDMw",
-      "id": "s19|真伤95亚索"
+      "id": "s19|真伤95亚索",
+      "rankKey": "真伤亚索"
     },
     {
       "n": "国风95霞",
@@ -121,7 +131,8 @@
       "tags": [],
       "isRec": true,
       "updatedAt": "2026-12-10T00:00:00+08:00",
-      "code": "#S19「国风95霞」（蚊酱）#MjE5OTkwMzU4Nzg0MzIzNzkxNzk2NDU0OTgzOTU4"
+      "code": "#S19「国风95霞」（蚊酱）#MjE5OTkwMzU4Nzg0MzIzNzkxNzk2NDU0OTgzOTU4",
+      "rankKey": "国风95霞"
     },
     {
       "n": "狗头烈娜塔",
@@ -136,7 +147,8 @@
       "note": "6级慢D核心三星，双大天使狗头抗伤，四个三星芬妮质变，8级六护卫大成。",
       "isRec": false,
       "updatedAt": "2026-12-08T00:00:00+08:00",
-      "code": "#S19「狗头烈娜塔」（蚊酱）#MjE5OTkwMzU4Nzg0MzIzNzkxNzk2NzM3MDE1Nzkz"
+      "code": "#S19「狗头烈娜塔」（蚊酱）#MjE5OTkwMzU4Nzg0MzIzNzkxNzk2NzM3MDE1Nzkz",
+      "rankKey": "狗头烈娜塔"
     },
     {
       "n": "4433薇恩",
@@ -150,7 +162,8 @@
       "note": "适合把把硬玩，冲大师必备！",
       "isRec": false,
       "updatedAt": "2026-12-06T00:00:00+08:00",
-      "code": "#S19「4433薇恩」（蚊酱）#MjE5OTkwMzU4Nzg0MzIzNzkxNzk2NDg4NzQxNjE5"
+      "code": "#S19「4433薇恩」（蚊酱）#MjE5OTkwMzU4Nzg0MzIzNzkxNzk2NDg4NzQxNjE5",
+      "rankKey": "4433薇恩"
     },
     {
       "n": "无限金币德莱文",
@@ -164,7 +177,8 @@
       "isRec": false,
       "note": "神器有金币类无脑冲！！",
       "updatedAt": "2026-12-05T00:00:00+08:00",
-      "code": "#S19「无限金币德莱文」（蚊酱）#MjE5OTkwMzU4Nzg0MzIzNzkxNzk2MzkyODMyOTcx"
+      "code": "#S19「无限金币德莱文」（蚊酱）#MjE5OTkwMzU4Nzg0MzIzNzkxNzk2MzkyODMyOTcx",
+      "rankKey": "无限金币德莱文"
     },
     {
       "n": "天才大龙",
@@ -178,7 +192,8 @@
       "isRec": false,
       "note": "有天才转可以冲一下这套，伤害爆炸！",
       "updatedAt": "2026-12-05T00:00:00+08:00",
-      "code": "#S19「天才大龙」（蚊酱）#MjE5OTkwMzU4Nzg0MzIzNzkxNzk2MzkyOTg5OTU1"
+      "code": "#S19「天才大龙」（蚊酱）#MjE5OTkwMzU4Nzg0MzIzNzkxNzk2MzkyOTg5OTU1",
+      "rankKey": "天才大龙"
     },
     {
       "n": "古典爵士烬",
@@ -192,7 +207,8 @@
       "isRec": false,
       "note": "开服必玩系列！",
       "publishedAt": "2026-12-03T17:45:09.791Z",
-      "code": "#S19「古典爵士烬」（蚊酱）#MjE5OTkwMzU4Nzg0MzIzNzkxNzk2MzE5MzkwODU1"
+      "code": "#S19「古典爵士烬」（蚊酱）#MjE5OTkwMzU4Nzg0MzIzNzkxNzk2MzE5MzkwODU1",
+      "rankKey": "古典爵士烬"
     },
     {
       "n": "高能酸辣粉",
@@ -204,7 +220,8 @@
       "isRec": false,
       "note": "低费赌狗，强度一流！",
       "publishedAt": "2026-12-03T17:45:09.791Z",
-      "code": "#S19「高能酸辣粉」（蚊酱）#MjE5OTkwMzU4Nzg0MzIzNzkxNzk2MzE5NTQ4OTA4"
+      "code": "#S19「高能酸辣粉」（蚊酱）#MjE5OTkwMzU4Nzg0MzIzNzkxNzk2MzE5NTQ4OTA4",
+      "rankKey": "高能酸辣粉"
     },
     {
       "n": "爵士九五·泽丽",
@@ -218,7 +235,8 @@
       "isRec": false,
       "note": "开服最强九五阵容！",
       "publishedAt": "2026-12-03T17:45:09.791Z",
-      "code": "#S19「爵士九五」（蚊酱）#MjE5OTkwMzU4Nzg0MzIzNzkxNzk2MzE5ODA2NDc5"
+      "code": "#S19「爵士九五」（蚊酱）#MjE5OTkwMzU4Nzg0MzIzNzkxNzk2MzE5ODA2NDc5",
+      "rankKey": "爵士九五·泽丽"
     },
     {
       "n": "闭环金克丝",
@@ -232,7 +250,8 @@
       "isRec": false,
       "note": "开服必玩系列！",
       "publishedAt": "2026-12-03T07:07:30.177Z",
-      "code": "#蚊酱S19「闭环金克丝」#MjE5OTkwMzU4Nzg0MzIzNzkxNzk2Mjg4OTM2MzI3"
+      "code": "#蚊酱S19「闭环金克丝」#MjE5OTkwMzU4Nzg0MzIzNzkxNzk2Mjg4OTM2MzI3",
+      "rankKey": "闭环金克丝"
     },
     {
       "n": "合奏琴女",
@@ -246,7 +265,8 @@
       "isRec": false,
       "note": "开服必玩系列！",
       "publishedAt": "2026-12-03T07:07:30.177Z",
-      "code": "#蚊酱S19「合奏琴女」#MjE5OTkwMzU4Nzg0MzIzNzkxNzk2MjgxMDU5NjYx"
+      "code": "#蚊酱S19「合奏琴女」#MjE5OTkwMzU4Nzg0MzIzNzkxNzk2MjgxMDU5NjYx",
+      "rankKey": "合奏琴女"
     },
     {
       "n": "天才蚂蚱",
@@ -260,7 +280,8 @@
       "isRec": false,
       "note": "开服必玩系列！",
       "publishedAt": "2026-12-03T07:07:30.177Z",
-      "code": "#蚊酱S19「天才蚂蚱」#MjE5OTkwMzU4Nzg0MzIzNzkxNzk2MjgxMzE5Nzgw"
+      "code": "#蚊酱S19「天才蚂蚱」#MjE5OTkwMzU4Nzg0MzIzNzkxNzk2MjgxMzE5Nzgw",
+      "rankKey": "天才蚂蚱"
     },
     {
       "n": "基兰开局",
@@ -269,7 +290,8 @@
       "cat": "s165",
       "note": "开局给基兰/奥恩",
       "code": "#蚊酱S16.5恭喜发财「基兰开局」#MTA5OTk1MjMwNzcxNjIzNTQxNzg5MDExMTY4NDEy",
-      "isRec": false
+      "isRec": false,
+      "rankKey": "基兰开局"
     },
     {
       "n": "杰斯开局",
@@ -278,7 +300,8 @@
       "cat": "s165",
       "note": "开局杰斯/卢娜",
       "code": "#蚊酱S16.5恭喜发财「杰斯开局」#MTA5OTk1MjMwNzcxNjIzNTQxNzg5MDExMzE1NDI3",
-      "isRec": false
+      "isRec": false,
+      "rankKey": "杰斯开局"
     },
     {
       "n": "千珏开局",
@@ -287,7 +310,8 @@
       "cat": "s165",
       "note": "开局千珏",
       "code": "#蚊酱S16.5恭喜发财（千珏开局）#MTA5OTk1MjMwNzcxNjIzNTQxNzg5MDExNDE0ODU5",
-      "isRec": false
+      "isRec": false,
+      "rankKey": "千珏开局"
     },
     {
       "n": "龙女开局",
@@ -296,7 +320,8 @@
       "cat": "s165",
       "note": "开局龙女",
       "code": "#蚊酱S16.5恭喜发财「龙女开局」#MTA5OTk1MjMwNzcxNjIzNTQxNzg5MDExNjI0NjU5",
-      "isRec": false
+      "isRec": false,
+      "rankKey": "龙女开局"
     },
     {
       "n": "稻草人开局",
@@ -305,7 +330,8 @@
       "cat": "s165",
       "note": "开局稻草人",
       "code": "#蚊酱S16.5恭喜发财「稻草人开局」#MTA5OTk1MjMwNzcxNjIzNTQxNzg5MDExNzAwNzA0",
-      "isRec": false
+      "isRec": false,
+      "rankKey": "稻草人开局"
     },
     {
       "n": "赛娜开局",
@@ -314,7 +340,8 @@
       "cat": "s165",
       "note": "赛娜开局",
       "code": "#蚊酱S16.5恭喜发财「赛娜开局」#MTA5OTk1MjMwNzcxNjIzNTQxNzg5MDExOTkwNDgw",
-      "isRec": false
+      "isRec": false,
+      "rankKey": "赛娜开局"
     },
     {
       "n": "阿兹尔开局",
@@ -323,7 +350,8 @@
       "cat": "s165",
       "note": "沙皇开局/恕瑞玛95",
       "code": "#蚊酱S16.5恭喜发财「阿兹尔开局」#MTA5OTk1MjMwNzcxNjIzNTQxNzg5MDEyMDY0MTk2",
-      "isRec": false
+      "isRec": false,
+      "rankKey": "阿兹尔开局"
     },
     {
       "n": "安妮开局",
@@ -332,7 +360,8 @@
       "cat": "s165",
       "note": "安妮开局/法师95",
       "code": "#蚊酱S16.5恭喜发财「安妮开局」#MTA5OTk1MjMwNzcxNjIzNTQxNzg5MDEyMTIyNjgw",
-      "isRec": false
+      "isRec": false,
+      "rankKey": "安妮开局"
     },
     {
       "n": "奥恩开局",
@@ -342,7 +371,8 @@
       "pending": true,
       "note": "奥恩开局可以搭配以上任意阵容玩，因为恭喜发财最不缺的就是装备",
       "code": "",
-      "isRec": false
+      "isRec": false,
+      "rankKey": "奥恩开局"
     }
   ],
   "announcement": "阵容码请在对应赛季导入，跨赛季无法通用。好用的阵容，也欢迎分享给朋友。"
