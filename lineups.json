@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": "2026-12-13 S19新增五杀铁男2.0",
+  "revision": "2026-12-13 S19推荐更新 五杀铁男2.0、闭环天使、高能酸辣粉、狗头烈娜塔",
   "rows": [
     {
       "n": "五杀铁男2.0",
@@ -17,8 +17,53 @@
         "五杀转必玩"
       ],
       "note": "五杀转连胜运营，8级解锁铁男，9级七五杀四编舞大成。",
-      "updatedAt": "2026-12-13T00:00:00+08:00",
+      "updatedAt": "2026-12-13T00:00:03+08:00",
       "code": "#S19「五杀铁男2.0」（蚊酱）#MjE5OTkwMzU4Nzg0MzIzNzkxNzk3MDkwMzgyMjM3"
+    },
+    {
+      "n": "闭环天使",
+      "season": "s19",
+      "cat": "cur",
+      "mainC": [
+        "天使"
+      ],
+      "ver": "V19.1a",
+      "tier": "T0+",
+      "isRec": true,
+      "note": "五杀连胜过渡，7级解锁天使，8级锁血速9，爵士闭环大成。",
+      "updatedAt": "2026-12-13T00:00:02+08:00",
+      "code": "#S19「闭环天使」（蚊酱）#MjE5OTkwMzU4Nzg0MzIzNzkxNzk2ODE0ODU4ODQ2",
+      "rankKey": "闭环天使"
+    },
+    {
+      "n": "高能酸辣粉",
+      "season": "s19",
+      "cat": "cur",
+      "mainC": [],
+      "ver": "V19.1",
+      "tier": "T0+",
+      "isRec": true,
+      "note": "低费赌狗，强度一流！",
+      "publishedAt": "2026-12-03T17:45:09.791Z",
+      "code": "#S19「高能酸辣粉」（蚊酱）#MjE5OTkwMzU4Nzg0MzIzNzkxNzk2MzE5NTQ4OTA4",
+      "rankKey": "高能酸辣粉",
+      "updatedAt": "2026-12-13T00:00:01+08:00"
+    },
+    {
+      "n": "狗头烈娜塔",
+      "season": "s19",
+      "cat": "cur",
+      "mainC": [
+        "狗头",
+        "烈娜塔"
+      ],
+      "ver": "V19.1",
+      "tier": "T0+",
+      "note": "6级慢D核心三星，双大天使狗头抗伤，四个三星芬妮质变，8级六护卫大成。",
+      "isRec": true,
+      "updatedAt": "2026-12-13T00:00:00+08:00",
+      "code": "#S19「狗头烈娜塔」（蚊酱）#MjE5OTkwMzU4Nzg0MzIzNzkxNzk2NzM3MDE1Nzkz",
+      "rankKey": "狗头烈娜塔"
     },
     {
       "n": "编舞月男",
@@ -122,21 +167,6 @@
       "rankKey": "五杀永恩"
     },
     {
-      "n": "闭环天使",
-      "season": "s19",
-      "cat": "cur",
-      "mainC": [
-        "天使"
-      ],
-      "ver": "V19.1a",
-      "tier": "T0+",
-      "isRec": true,
-      "note": "五杀连胜过渡，7级解锁天使，8级锁血速9，爵士闭环大成。",
-      "updatedAt": "2026-12-10T00:00:00+08:00",
-      "code": "#S19「闭环天使」（蚊酱）#MjE5OTkwMzU4Nzg0MzIzNzkxNzk2ODE0ODU4ODQ2",
-      "rankKey": "闭环天使"
-    },
-    {
       "n": "五杀铁男95",
       "season": "s19",
       "cat": "cur",
@@ -183,22 +213,6 @@
       "updatedAt": "2026-12-10T00:00:00+08:00",
       "code": "#S19「国风95霞」（蚊酱）#MjE5OTkwMzU4Nzg0MzIzNzkxNzk2NDU0OTgzOTU4",
       "rankKey": "国风95霞"
-    },
-    {
-      "n": "狗头烈娜塔",
-      "season": "s19",
-      "cat": "cur",
-      "mainC": [
-        "狗头",
-        "烈娜塔"
-      ],
-      "ver": "V19.1",
-      "tier": "T0+",
-      "note": "6级慢D核心三星，双大天使狗头抗伤，四个三星芬妮质变，8级六护卫大成。",
-      "isRec": false,
-      "updatedAt": "2026-12-08T00:00:00+08:00",
-      "code": "#S19「狗头烈娜塔」（蚊酱）#MjE5OTkwMzU4Nzg0MzIzNzkxNzk2NzM3MDE1Nzkz",
-      "rankKey": "狗头烈娜塔"
     },
     {
       "n": "4433薇恩",
@@ -259,19 +273,6 @@
       "publishedAt": "2026-12-03T17:45:09.791Z",
       "code": "#S19「古典爵士烬」（蚊酱）#MjE5OTkwMzU4Nzg0MzIzNzkxNzk2MzE5MzkwODU1",
       "rankKey": "古典爵士烬"
-    },
-    {
-      "n": "高能酸辣粉",
-      "season": "s19",
-      "cat": "cur",
-      "mainC": [],
-      "ver": "V19.1",
-      "tier": "T0+",
-      "isRec": false,
-      "note": "低费赌狗，强度一流！",
-      "publishedAt": "2026-12-03T17:45:09.791Z",
-      "code": "#S19「高能酸辣粉」（蚊酱）#MjE5OTkwMzU4Nzg0MzIzNzkxNzk2MzE5NTQ4OTA4",
-      "rankKey": "高能酸辣粉"
     },
     {
       "n": "爵士九五·泽丽",
