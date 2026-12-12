@@ -1,7 +1,25 @@
 {
   "schemaVersion": 1,
-  "revision": "2026-12-12 S19新增编舞月男",
+  "revision": "2026-12-13 S19新增五杀铁男2.0",
   "rows": [
+    {
+      "n": "五杀铁男2.0",
+      "rankKey": "五杀铁男2.0",
+      "season": "s19",
+      "cat": "cur",
+      "mainC": [
+        "铁男"
+      ],
+      "ver": "V19.1a",
+      "tier": "T0+",
+      "isRec": true,
+      "tags": [
+        "五杀转必玩"
+      ],
+      "note": "五杀转连胜运营，8级解锁铁男，9级七五杀四编舞大成。",
+      "updatedAt": "2026-12-13T00:00:00+08:00",
+      "code": "#S19「五杀铁男2.0」（蚊酱）#MjE5OTkwMzU4Nzg0MzIzNzkxNzk3MDkwMzgyMjM3"
+    },
     {
       "n": "编舞月男",
       "rankKey": "编舞月男",
