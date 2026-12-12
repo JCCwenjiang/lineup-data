@@ -1,7 +1,23 @@
 {
   "schemaVersion": 1,
-  "revision": "2026-12-11 更新无限金币俄洛伊",
+  "revision": "2026-12-12 S19新增7钢永恩月男",
   "rows": [
+    {
+      "n": "7钢永恩月男",
+      "rankKey": "7钢永恩月男",
+      "season": "s19",
+      "cat": "cur",
+      "mainC": [
+        "永恩",
+        "月男"
+      ],
+      "ver": "V19.1a",
+      "tier": "T0+",
+      "isRec": true,
+      "note": "心之钢连胜运营，8级永恩锁血，9级七钢成型，月男永恩双核爆发。",
+      "updatedAt": "2026-12-12T00:00:00+08:00",
+      "code": "#S19「7钢永恩月男」（蚊酱）#MjE5OTkwMzU4Nzg0MzIzNzkxNzk3MDM4OTk3NTE5"
+    },
     {
       "n": "无限金币俄洛伊",
       "season": "s19",
