@@ -1,7 +1,23 @@
 {
   "schemaVersion": 1,
-  "revision": "2026-12-12 S19新增7钢永恩月男",
+  "revision": "2026-12-12 S19新增编舞月男",
   "rows": [
+    {
+      "n": "编舞月男",
+      "rankKey": "编舞月男",
+      "season": "s19",
+      "cat": "cur",
+      "mainC": [
+        "月男",
+        "永恩"
+      ],
+      "ver": "V19.1a",
+      "tier": "T0+",
+      "isRec": true,
+      "note": "心之钢连胜运营，8级永恩盖伦锁血，9级4编舞成型。（这套比7钢月男强度更高）",
+      "updatedAt": "2026-12-12T00:00:00+08:00",
+      "code": "#S19「编舞月男」（蚊酱）#MjE5OTkwMzU4Nzg0MzIzNzkxNzk3MDM5NTkxODYx"
+    },
     {
       "n": "7钢永恩月男",
       "rankKey": "7钢永恩月男",
