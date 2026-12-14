@@ -1,7 +1,64 @@
 {
   "schemaVersion": 1,
-  "revision": "2026-12-13 S19推荐更新 五杀铁男2.0、闭环天使、高能酸辣粉、狗头烈娜塔",
+  "revision": "2026-12-14 新增德莱文卡莎、主宰双C、佐伊辛德拉，调整皇冠推荐",
   "rows": [
+    {
+      "n": "德莱文卡莎",
+      "rankKey": "德莱文卡莎",
+      "season": "s19",
+      "cat": "cur",
+      "mainC": [
+        "德莱文",
+        "卡莎"
+      ],
+      "ver": "V19.1a",
+      "tier": "T0",
+      "isRec": true,
+      "tags": [
+        "巨龙必玩"
+      ],
+      "note": "7级慢D三星卡莎、布隆，巨九无限触发特效，大触打钱提升后期上限。",
+      "updatedAt": "2026-12-14T00:00:02+08:00",
+      "code": "#S19「德莱文卡莎」（蚊酱）#MjE5OTkwMzU4Nzg0MzIzNzkxNzk3MjA2OTI4NDM5"
+    },
+    {
+      "n": "主宰双C",
+      "rankKey": "主宰双C",
+      "season": "s19",
+      "cat": "cur",
+      "mainC": [
+        "拉克丝",
+        "死歌"
+      ],
+      "ver": "V19.1a",
+      "tier": "T0",
+      "isRec": false,
+      "tags": [
+        "上分"
+      ],
+      "note": "6级慢D三核三星，六主宰超强坦度，拉克丝死歌双法系输出。",
+      "updatedAt": "2026-12-14T00:00:01+08:00",
+      "code": "#S19「主宰双C」（蚊酱）#MjE5OTkwMzU4Nzg0MzIzNzkxNzk3MjA3MTI1MDYw"
+    },
+    {
+      "n": "佐伊辛德拉",
+      "rankKey": "佐伊辛德拉",
+      "season": "s19",
+      "cat": "cur",
+      "mainC": [
+        "佐伊",
+        "辛德拉"
+      ],
+      "ver": "V19.1a",
+      "tier": "T0",
+      "isRec": false,
+      "tags": [
+        "上分"
+      ],
+      "note": "3-1追三星佐伊，7级慢D辛德拉和布隆，九人口五海四法双C爆发。",
+      "updatedAt": "2026-12-14T00:00:00+08:00",
+      "code": "#S19「佐伊辛德拉」（蚊酱）#MjE5OTkwMzU4Nzg0MzIzNzkxNzk3MjA3NDIxNDYy"
+    },
     {
       "n": "五杀铁男2.0",
       "rankKey": "五杀铁男2.0",
@@ -12,7 +69,7 @@
       ],
       "ver": "V19.1a",
       "tier": "T0+",
-      "isRec": true,
+      "isRec": false,
       "tags": [
         "五杀转必玩"
       ],
@@ -29,7 +86,7 @@
       ],
       "ver": "V19.1a",
       "tier": "T0+",
-      "isRec": true,
+      "isRec": false,
       "note": "五杀连胜过渡，7级解锁天使，8级锁血速9，爵士闭环大成。",
       "updatedAt": "2026-12-13T00:00:02+08:00",
       "code": "#S19「闭环天使」（蚊酱）#MjE5OTkwMzU4Nzg0MzIzNzkxNzk2ODE0ODU4ODQ2",
@@ -76,7 +133,7 @@
       ],
       "ver": "V19.1a",
       "tier": "T0+",
-      "isRec": true,
+      "isRec": false,
       "note": "心之钢连胜运营，8级永恩盖伦锁血，9级4编舞成型。（这套比7钢月男强度更高）",
       "updatedAt": "2026-12-12T00:00:00+08:00",
       "code": "#S19「编舞月男」（蚊酱）#MjE5OTkwMzU4Nzg0MzIzNzkxNzk3MDM5NTkxODYx"
@@ -92,7 +149,7 @@
       ],
       "ver": "V19.1a",
       "tier": "T0+",
-      "isRec": true,
+      "isRec": false,
       "note": "心之钢连胜运营，8级永恩锁血，9级七钢成型，月男永恩双核爆发。",
       "updatedAt": "2026-12-12T00:00:00+08:00",
       "code": "#S19「7钢永恩月男」（蚊酱）#MjE5OTkwMzU4Nzg0MzIzNzkxNzk3MDM4OTk3NTE5"
@@ -129,7 +186,7 @@
       ],
       "ver": "V19.1a",
       "tier": "T0+",
-      "isRec": true,
+      "isRec": false,
       "note": "连胜运营速8，永恩盖伦双核锁血，9级补月男与卡牌提升上限。",
       "updatedAt": "2026-12-10T00:00:00+08:00",
       "code": "#S19「编舞永恩」（蚊酱）#MjE5OTkwMzU4Nzg0MzIzNzkxNzk2ODk2NDkyMDI2",
@@ -145,7 +202,7 @@
       ],
       "ver": "V19.1a",
       "tier": "T0+",
-      "isRec": true,
+      "isRec": false,
       "note": "离子连胜过渡，8级七离子锁血，9级补两星格温，双C输出大成。",
       "updatedAt": "2026-12-10T00:00:00+08:00",
       "code": "#S19「7离子金丝格」（蚊酱）#MjE5OTkwMzU4Nzg0MzIzNzkxNzk2ODk2OTk4MTcz",
@@ -160,7 +217,7 @@
       ],
       "ver": "V19.1a",
       "tier": "T0+",
-      "isRec": true,
+      "isRec": false,
       "note": "五杀转永恩，8级七五杀锁血，9级补齐四编舞，三核输出大成。",
       "updatedAt": "2026-12-10T00:00:00+08:00",
       "code": "#S19「五杀永恩」（蚊酱）#MjE5OTkwMzU4Nzg0MzIzNzkxNzk2ODkwNjQ2OTY4",
@@ -176,7 +233,7 @@
       "ver": "V19.1",
       "tier": "T0+",
       "note": "五杀连胜运营，8级解锁铁男，赢4输3解锁洛，速9高费大成。",
-      "isRec": true,
+      "isRec": false,
       "updatedAt": "2026-12-10T00:00:00+08:00",
       "code": "#S19「五杀铁男95」（蚊酱）#MjE5OTkwMzU4Nzg0MzIzNzkxNzk2NjUxNTUxODUz",
       "rankKey": "五杀铁男95"
@@ -192,7 +249,7 @@
       "tier": "T0+",
       "note": "A面连胜运营，7级解锁亚索，8级锁血速9，五真伤强势成型。",
       "tags": [],
-      "isRec": true,
+      "isRec": false,
       "updatedAt": "2026-12-10T00:00:00+08:00",
       "code": "#S19「真伤亚索」（蚊酱）#MjE5OTkwMzU4Nzg0MzIzNzkxNzk2NTcxNTA5MDMw",
       "id": "s19|真伤95亚索",
