@@ -1,7 +1,20 @@
 {
   "schemaVersion": 1,
-  "revision": "2026-12-14 新增德莱文卡莎、主宰双C、佐伊辛德拉，调整皇冠推荐",
+  "revision": "2026-12-17 S19 V19.2 新增7离子盗宗",
   "rows": [
+    {
+      "n": "7离子盗宗",
+      "rankKey": "7离子盗宗",
+      "season": "s19",
+      "cat": "cur",
+      "mainC": [],
+      "ver": "V19.2",
+      "tier": "T0+",
+      "isRec": true,
+      "note": "离子连胜速8，七离锁血，四张4费灵活追三，盗宗冲上限。",
+      "updatedAt": "2026-12-17T08:00:00+08:00",
+      "code": "#S19「7离子盗宗」（蚊酱）#MjE5OTkwMzU4Nzg0MzIzNzkxNzk3NDIxNTc2NDQ3"
+    },
     {
       "n": "德莱文卡莎",
       "rankKey": "德莱文卡莎",
