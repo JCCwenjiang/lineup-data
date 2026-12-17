@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": "2026-12-18 S19 V19.2 新增永恩亚索",
+  "revision": "2026-12-18 S19 V19.2 更新永恩亚索阵容码",
   "rows": [
     {
       "n": "永恩亚索",
@@ -16,7 +16,7 @@
       "isRec": true,
       "note": "7级解锁亚索，8级双C锁血，9级四编舞四舞者，双核切后排。",
       "updatedAt": "2026-12-18T00:00:00+08:00",
-      "code": "#S19「永恩亚索」（蚊酱）#MjE5OTkwMzU4Nzg0MzIzNzkxNzk3NTIxODU4OTky"
+      "code": "#S19「永恩亚索」（蚊酱）#MjE5OTkwMzU4Nzg0MzIzNzkxNzk3NTI2NzI3MjY5"
     },
     {
       "n": "7离子盗宗",
