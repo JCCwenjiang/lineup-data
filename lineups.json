@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": "2026-12-18 S19 狗头烈娜塔、五杀铁男2.0 更新至第二、三位",
+  "revision": "2026-12-18 S19 4433永恩亚索七天热榜补入99次",
   "rows": [
     {
       "n": "4433永恩亚索",
@@ -19,6 +19,12 @@
       "code": "#S19「4433永恩亚索」（蚊酱）#MjE5OTkwMzU4Nzg0MzIzNzkxNzk3NTI2NzI3MjY5",
       "previousNames": [
         "永恩亚索"
+      ],
+      "rankAdjustments": [
+        {
+          "day": 20805,
+          "delta": 99
+        }
       ]
     },
     {
