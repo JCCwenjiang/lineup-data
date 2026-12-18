@@ -1,7 +1,31 @@
 {
   "schemaVersion": 1,
-  "revision": "2026-12-18 S19 4433永恩亚索七天热榜补入99次",
+  "revision": "2026-12-19 S19 V19.2 新增护卫狗头2.0，热榜起始加100",
   "rows": [
+    {
+      "n": "护卫狗头2.0",
+      "rankKey": "护卫狗头2.0",
+      "season": "s19",
+      "cat": "cur",
+      "mainC": [
+        "狗头"
+      ],
+      "ver": "V19.2",
+      "tier": "T0+",
+      "isRec": true,
+      "tags": [
+        "2费赌狗"
+      ],
+      "note": "V19.2护卫狗头重回T0，独家大成轻松冲前二，版本强势上分阵容！",
+      "updatedAt": "2026-12-19T00:00:00+08:00",
+      "code": "#S19「护卫狗头2.0」（蚊酱）#MjE5OTkwMzU4Nzg0MzIzNzkxNzk3NjA4MzgzMjMy",
+      "rankAdjustments": [
+        {
+          "day": 20806,
+          "delta": 100
+        }
+      ]
+    },
     {
       "n": "4433永恩亚索",
       "rankKey": "永恩亚索",
