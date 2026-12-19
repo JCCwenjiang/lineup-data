@@ -1,7 +1,41 @@
 {
   "schemaVersion": 1,
-  "revision": "2026-12-19 S19 V19.2 新增护卫狗头2.0，热榜起始加100",
+  "revision": "2026-12-20 S19 V19.2 新增月卡九五、主宰大龙",
   "rows": [
+    {
+      "n": "月卡九五",
+      "rankKey": "月卡九五",
+      "season": "s19",
+      "cat": "cur",
+      "mainC": [
+        "月男",
+        "卡牌"
+      ],
+      "ver": "V19.2",
+      "tier": "T0+",
+      "isRec": true,
+      "tags": [
+        "九五"
+      ],
+      "note": "V19.2月男连续两次加强，寒冰过渡速9，月男卡牌双核输出，版本强势九五！",
+      "updatedAt": "2026-12-20T00:00:01+08:00",
+      "code": "#S19「月卡九五」（蚊酱）#MjE5OTkwMzU4Nzg0MzIzNzkxNzk3Njk2NDc2MTE3"
+    },
+    {
+      "n": "主宰大龙",
+      "rankKey": "主宰大龙",
+      "season": "s19",
+      "cat": "cur",
+      "mainC": [
+        "大龙"
+      ],
+      "ver": "V19.2",
+      "tier": "T0+",
+      "isRec": true,
+      "note": "高主宰极致减伤，暴击大龙全屏轰炸，V19.2高上限运营新玩法！",
+      "updatedAt": "2026-12-20T00:00:00+08:00",
+      "code": "#S19「主宰大龙」（蚊酱）#MjE5OTkwMzU4Nzg0MzIzNzkxNzk3Njk3MjMzMTc3"
+    },
     {
       "n": "护卫狗头2.0",
       "rankKey": "护卫狗头2.0",
