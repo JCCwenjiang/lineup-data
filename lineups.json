@@ -70,8 +70,33 @@
     "syncingLabel": "同步中…"
   },
   "schemaVersion": 1,
-  "revision": "2026-12-20 新增小程序界面文案配置",
+  "revision": "2026-12-21 7心之钢月男替换7钢永恩月男，沿用热榜编号并加100",
   "rows": [
+    {
+      "n": "7心之钢月男",
+      "rankKey": "7钢永恩月男",
+      "season": "s19",
+      "cat": "cur",
+      "mainC": [
+        "永恩",
+        "月男"
+      ],
+      "ver": "V19.2",
+      "tier": "T0+",
+      "isRec": true,
+      "note": "V19.2月男加强，七钢双C享受120%加成，永恩切后、月男收割，后期上限极高。",
+      "updatedAt": "2026-12-21T17:25:09+08:00",
+      "code": "#S19「7心之钢月男」（蚊酱）#MjE5OTkwMzU4Nzg0MzIzNzkxNzk3ODQ0ODg1MDk5",
+      "previousNames": [
+        "7钢永恩月男"
+      ],
+      "rankAdjustments": [
+        {
+          "day": 20808,
+          "delta": 100
+        }
+      ]
+    },
     {
       "n": "月卡九五",
       "rankKey": "月卡九五",
@@ -315,22 +340,6 @@
       "note": "心之钢连胜运营，8级永恩盖伦锁血，9级4编舞成型。（这套比7钢月男强度更高）",
       "updatedAt": "2026-12-12T00:00:00+08:00",
       "code": "#S19「编舞月男」（蚊酱）#MjE5OTkwMzU4Nzg0MzIzNzkxNzk3MDM5NTkxODYx"
-    },
-    {
-      "n": "7钢永恩月男",
-      "rankKey": "7钢永恩月男",
-      "season": "s19",
-      "cat": "cur",
-      "mainC": [
-        "永恩",
-        "月男"
-      ],
-      "ver": "V19.1a",
-      "tier": "T0+",
-      "isRec": false,
-      "note": "心之钢连胜运营，8级永恩锁血，9级七钢成型，月男永恩双核爆发。",
-      "updatedAt": "2026-12-12T00:00:00+08:00",
-      "code": "#S19「7钢永恩月男」（蚊酱）#MjE5OTkwMzU4Nzg0MzIzNzkxNzk3MDM4OTk3NTE5"
     },
     {
       "n": "无限金币俄洛伊",
