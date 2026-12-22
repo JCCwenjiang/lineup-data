@@ -70,8 +70,33 @@
     "syncingLabel": "同步中…"
   },
   "schemaVersion": 1,
-  "revision": "2026-12-21 7心之钢月男替换7钢永恩月男，沿用热榜编号并加100",
+  "revision": "2026-12-22 S19 V19.2 新增编舞高能提莫，热榜预设100次",
   "rows": [
+    {
+      "n": "编舞高能提莫",
+      "rankKey": "编舞高能提莫",
+      "season": "s19",
+      "cat": "cur",
+      "mainC": [
+        "提莫",
+        "芬妮"
+      ],
+      "ver": "V19.2",
+      "tier": "T0+",
+      "isRec": true,
+      "tags": [
+        "高能九五"
+      ],
+      "note": "高能芬妮转型新玩法，低费三星保血速9，900热度解锁提莫，高编舞爆发输出！",
+      "updatedAt": "2026-12-22T18:00:54+08:00",
+      "code": "#S19「编舞高能提莫」（蚊酱）#MjE5OTkwMzU4Nzg0MzIzNzkxNzk3OTMyMTE2MzM3",
+      "rankAdjustments": [
+        {
+          "day": 20809,
+          "delta": 100
+        }
+      ]
+    },
     {
       "n": "7心之钢月男",
       "rankKey": "7钢永恩月男",
