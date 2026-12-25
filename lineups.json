@@ -70,8 +70,32 @@
     "syncingLabel": "同步中…"
   },
   "schemaVersion": 1,
-  "revision": "2026-12-22 S19 V19.2 新增编舞高能提莫，热榜预设100次",
+  "revision": "2026-12-26 S19 V19.2d 新增爵士国风霞，热榜预设100次",
   "rows": [
+    {
+      "n": "爵士国风霞",
+      "rankKey": "爵士国风霞",
+      "season": "s19",
+      "cat": "cur",
+      "mainC": [
+        "霞"
+      ],
+      "ver": "V19.2d",
+      "tier": "T0+",
+      "isRec": true,
+      "tags": [
+        "高能九五"
+      ],
+      "note": "羊刀连胜运营，8级找霞解锁国风，9级三爵士三国风成型，双物理C强势收割。",
+      "updatedAt": "2026-12-26T00:19:05+08:00",
+      "code": "#S19「爵士国风霞」（蚊酱）#MjE5OTkwMzU4Nzg0MzIzNzkxNzk4MjE1MzY4MjU2",
+      "rankAdjustments": [
+        {
+          "day": 20813,
+          "delta": 100
+        }
+      ]
+    },
     {
       "n": "编舞高能提莫",
       "rankKey": "编舞高能提莫",
