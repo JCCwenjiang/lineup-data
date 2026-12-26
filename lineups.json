@@ -70,8 +70,97 @@
     "syncingLabel": "同步中…"
   },
   "schemaVersion": 1,
-  "revision": "2026-12-26 S19 V19.2d 新增爵士国风霞，热榜预设100次",
+  "revision": "2026-12-27 S19 V19.2d 更新六套推荐阵容与皇冠",
   "rows": [
+    {
+      "n": "4433永恩亚索",
+      "rankKey": "永恩亚索",
+      "season": "s19",
+      "cat": "cur",
+      "mainC": [
+        "永恩",
+        "亚索"
+      ],
+      "ver": "V19.2d",
+      "tier": "T0+",
+      "isRec": true,
+      "note": "7级解锁亚索，8级双C锁血，9级四编舞四舞者，双核切后排。",
+      "updatedAt": "2026-12-27T00:30:27+08:00",
+      "code": "#S19「4433永恩亚索」（蚊酱）#MjE5OTkwMzU4Nzg0MzIzNzkxNzk3NTI2NzI3MjY5",
+      "previousNames": [
+        "永恩亚索"
+      ],
+      "rankAdjustments": [
+        {
+          "day": 20805,
+          "delta": 99
+        }
+      ]
+    },
+    {
+      "n": "闭环天使",
+      "season": "s19",
+      "cat": "cur",
+      "mainC": [
+        "天使"
+      ],
+      "ver": "V19.2d",
+      "tier": "T0+",
+      "isRec": true,
+      "note": "五杀连胜过渡，7级解锁天使，8级锁血速9，爵士闭环大成。",
+      "updatedAt": "2026-12-27T00:30:26+08:00",
+      "code": "#S19「闭环天使」（蚊酱）#MjE5OTkwMzU4Nzg0MzIzNzkxNzk2ODE0ODU4ODQ2",
+      "rankKey": "闭环天使"
+    },
+    {
+      "n": "月卡九五",
+      "rankKey": "月卡九五",
+      "season": "s19",
+      "cat": "cur",
+      "mainC": [
+        "月男",
+        "卡牌"
+      ],
+      "ver": "V19.2d",
+      "tier": "T0+",
+      "isRec": true,
+      "tags": [
+        "九五"
+      ],
+      "note": "V19.2月男连续两次加强，寒冰过渡速9，月男卡牌双核输出，版本强势九五！",
+      "updatedAt": "2026-12-27T00:30:25+08:00",
+      "code": "#S19「月卡九五」（蚊酱）#MjE5OTkwMzU4Nzg0MzIzNzkxNzk3Njk2NDc2MTE3",
+      "rankAdjustments": [
+        {
+          "day": 20807,
+          "delta": 130
+        }
+      ]
+    },
+    {
+      "n": "护卫狗头2.0",
+      "rankKey": "护卫狗头2.0",
+      "season": "s19",
+      "cat": "cur",
+      "mainC": [
+        "狗头"
+      ],
+      "ver": "V19.2d",
+      "tier": "T0+",
+      "isRec": true,
+      "tags": [
+        "2费赌狗"
+      ],
+      "note": "V19.2护卫狗头重回T0，独家大成轻松冲前二，版本强势上分阵容！",
+      "updatedAt": "2026-12-27T00:30:24+08:00",
+      "code": "#S19「护卫狗头2.0」（蚊酱）#MjE5OTkwMzU4Nzg0MzIzNzkxNzk3NjA4MzgzMjMy",
+      "rankAdjustments": [
+        {
+          "day": 20806,
+          "delta": 100
+        }
+      ]
+    },
     {
       "n": "爵士国风霞",
       "rankKey": "爵士国风霞",
@@ -87,7 +176,7 @@
         "高能九五"
       ],
       "note": "羊刀连胜运营，8级找霞解锁国风，9级三爵士三国风成型，双物理C强势收割。",
-      "updatedAt": "2026-12-26T00:19:05+08:00",
+      "updatedAt": "2026-12-27T00:30:23+08:00",
       "code": "#S19「爵士国风霞」（蚊酱）#MjE5OTkwMzU4Nzg0MzIzNzkxNzk4MjE1MzY4MjU2",
       "rankAdjustments": [
         {
@@ -95,6 +184,24 @@
           "delta": 100
         }
       ]
+    },
+    {
+      "n": "五杀铁男2.0",
+      "rankKey": "五杀铁男2.0",
+      "season": "s19",
+      "cat": "cur",
+      "mainC": [
+        "铁男"
+      ],
+      "ver": "V19.2d",
+      "tier": "T0+",
+      "isRec": true,
+      "tags": [
+        "五杀转必玩"
+      ],
+      "note": "五杀转连胜运营，8级解锁铁男，9级七五杀四编舞大成。",
+      "updatedAt": "2026-12-27T00:30:22+08:00",
+      "code": "#S19「五杀铁男2.0」（蚊酱）#MjE5OTkwMzU4Nzg0MzIzNzkxNzk3MDkwMzgyMjM3"
     },
     {
       "n": "编舞高能提莫",
@@ -107,7 +214,7 @@
       ],
       "ver": "V19.2",
       "tier": "T0+",
-      "isRec": true,
+      "isRec": false,
       "tags": [
         "高能九五"
       ],
@@ -132,7 +239,7 @@
       ],
       "ver": "V19.2",
       "tier": "T0+",
-      "isRec": true,
+      "isRec": false,
       "note": "V19.2月男加强，七钢双C享受120%加成，永恩切后、月男收割，后期上限极高。",
       "updatedAt": "2026-12-21T17:25:09+08:00",
       "code": "#S19「7心之钢月男」（蚊酱）#MjE5OTkwMzU4Nzg0MzIzNzkxNzk3ODQ0ODg1MDk5",
@@ -147,31 +254,6 @@
       ]
     },
     {
-      "n": "月卡九五",
-      "rankKey": "月卡九五",
-      "season": "s19",
-      "cat": "cur",
-      "mainC": [
-        "月男",
-        "卡牌"
-      ],
-      "ver": "V19.2",
-      "tier": "T0+",
-      "isRec": true,
-      "tags": [
-        "九五"
-      ],
-      "note": "V19.2月男连续两次加强，寒冰过渡速9，月男卡牌双核输出，版本强势九五！",
-      "updatedAt": "2026-12-20T00:00:01+08:00",
-      "code": "#S19「月卡九五」（蚊酱）#MjE5OTkwMzU4Nzg0MzIzNzkxNzk3Njk2NDc2MTE3",
-      "rankAdjustments": [
-        {
-          "day": 20807,
-          "delta": 130
-        }
-      ]
-    },
-    {
       "n": "主宰大龙",
       "rankKey": "主宰大龙",
       "season": "s19",
@@ -181,7 +263,7 @@
       ],
       "ver": "V19.2",
       "tier": "T0+",
-      "isRec": true,
+      "isRec": false,
       "note": "高主宰极致减伤，暴击大龙全屏轰炸，V19.2高上限运营新玩法！",
       "updatedAt": "2026-12-20T00:00:00+08:00",
       "code": "#S19「主宰大龙」（蚊酱）#MjE5OTkwMzU4Nzg0MzIzNzkxNzk3Njk3MjMzMTc3",
@@ -189,55 +271,6 @@
         {
           "day": 20807,
           "delta": 130
-        }
-      ]
-    },
-    {
-      "n": "护卫狗头2.0",
-      "rankKey": "护卫狗头2.0",
-      "season": "s19",
-      "cat": "cur",
-      "mainC": [
-        "狗头"
-      ],
-      "ver": "V19.2",
-      "tier": "T0+",
-      "isRec": true,
-      "tags": [
-        "2费赌狗"
-      ],
-      "note": "V19.2护卫狗头重回T0，独家大成轻松冲前二，版本强势上分阵容！",
-      "updatedAt": "2026-12-19T00:00:00+08:00",
-      "code": "#S19「护卫狗头2.0」（蚊酱）#MjE5OTkwMzU4Nzg0MzIzNzkxNzk3NjA4MzgzMjMy",
-      "rankAdjustments": [
-        {
-          "day": 20806,
-          "delta": 100
-        }
-      ]
-    },
-    {
-      "n": "4433永恩亚索",
-      "rankKey": "永恩亚索",
-      "season": "s19",
-      "cat": "cur",
-      "mainC": [
-        "永恩",
-        "亚索"
-      ],
-      "ver": "V19.2",
-      "tier": "T0+",
-      "isRec": true,
-      "note": "7级解锁亚索，8级双C锁血，9级四编舞四舞者，双核切后排。",
-      "updatedAt": "2026-12-18T00:00:02+08:00",
-      "code": "#S19「4433永恩亚索」（蚊酱）#MjE5OTkwMzU4Nzg0MzIzNzkxNzk3NTI2NzI3MjY5",
-      "previousNames": [
-        "永恩亚索"
-      ],
-      "rankAdjustments": [
-        {
-          "day": 20805,
-          "delta": 99
         }
       ]
     },
@@ -252,28 +285,10 @@
       "ver": "V19.1",
       "tier": "T0+",
       "note": "6级慢D核心三星，双大天使狗头抗伤，四个三星芬妮质变，8级六护卫大成。",
-      "isRec": true,
+      "isRec": false,
       "updatedAt": "2026-12-18T00:00:01+08:00",
       "code": "#S19「狗头烈娜塔」（蚊酱）#MjE5OTkwMzU4Nzg0MzIzNzkxNzk2NzM3MDE1Nzkz",
       "rankKey": "狗头烈娜塔"
-    },
-    {
-      "n": "五杀铁男2.0",
-      "rankKey": "五杀铁男2.0",
-      "season": "s19",
-      "cat": "cur",
-      "mainC": [
-        "铁男"
-      ],
-      "ver": "V19.1a",
-      "tier": "T0+",
-      "isRec": false,
-      "tags": [
-        "五杀转必玩"
-      ],
-      "note": "五杀转连胜运营，8级解锁铁男，9级七五杀四编舞大成。",
-      "updatedAt": "2026-12-18T00:00:00+08:00",
-      "code": "#S19「五杀铁男2.0」（蚊酱）#MjE5OTkwMzU4Nzg0MzIzNzkxNzk3MDkwMzgyMjM3"
     },
     {
       "n": "7离子盗宗",
@@ -283,7 +298,7 @@
       "mainC": [],
       "ver": "V19.2",
       "tier": "T0+",
-      "isRec": true,
+      "isRec": false,
       "note": "离子连胜速8，七离锁血，四张4费灵活追三，盗宗冲上限。",
       "updatedAt": "2026-12-17T08:00:00+08:00",
       "code": "#S19「7离子盗宗」（蚊酱）#MjE5OTkwMzU4Nzg0MzIzNzkxNzk3NDIxNTc2NDQ3"
@@ -299,7 +314,7 @@
       ],
       "ver": "V19.1a",
       "tier": "T0",
-      "isRec": true,
+      "isRec": false,
       "tags": [
         "巨龙必玩"
       ],
@@ -346,28 +361,13 @@
       "code": "#S19「佐伊辛德拉」（蚊酱）#MjE5OTkwMzU4Nzg0MzIzNzkxNzk3MjA3NDIxNDYy"
     },
     {
-      "n": "闭环天使",
-      "season": "s19",
-      "cat": "cur",
-      "mainC": [
-        "天使"
-      ],
-      "ver": "V19.1a",
-      "tier": "T0+",
-      "isRec": false,
-      "note": "五杀连胜过渡，7级解锁天使，8级锁血速9，爵士闭环大成。",
-      "updatedAt": "2026-12-13T00:00:02+08:00",
-      "code": "#S19「闭环天使」（蚊酱）#MjE5OTkwMzU4Nzg0MzIzNzkxNzk2ODE0ODU4ODQ2",
-      "rankKey": "闭环天使"
-    },
-    {
       "n": "高能酸辣粉",
       "season": "s19",
       "cat": "cur",
       "mainC": [],
       "ver": "V19.1",
       "tier": "T0+",
-      "isRec": true,
+      "isRec": false,
       "note": "低费赌狗，强度一流！",
       "publishedAt": "2026-12-03T17:45:09.791Z",
       "code": "#S19「高能酸辣粉」（蚊酱）#MjE5OTkwMzU4Nzg0MzIzNzkxNzk2MzE5NTQ4OTA4",
@@ -400,7 +400,7 @@
       ],
       "ver": "V19.1a",
       "tier": "T0+",
-      "isRec": true,
+      "isRec": false,
       "note": "6级慢D双三星，俄洛依（优先冰甲）无限打钱，四个三星质变，后期拉9提升上限。",
       "updatedAt": "2026-12-11T00:00:00+08:00",
       "code": "#S19「无限金币俄洛伊」（蚊酱）#MjE5OTkwMzU4Nzg0MzIzNzkxNzk2OTg5NzY1OTM3",
@@ -502,7 +502,7 @@
       "tier": "T0+",
       "note": "隐藏彩蛋11人口秒杀3星5费！",
       "tags": [],
-      "isRec": true,
+      "isRec": false,
       "updatedAt": "2026-12-10T00:00:00+08:00",
       "code": "#S19「国风95霞」（蚊酱）#MjE5OTkwMzU4Nzg0MzIzNzkxNzk2NDU0OTgzOTU4",
       "rankKey": "国风95霞"
